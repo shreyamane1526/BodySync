@@ -1,0 +1,21 @@
+[
+  {
+    "userId": "uid_alex",
+    "date": "2026-01-17",
+    "meals": [
+      {
+        "id": "meal_bf_1",
+        "type": "breakfast",
+        "items": [
+          {"name": "Banana", "calories": 89, "protein": 1.1, "carbs": 22.8, "fats": 0.3, "serving": "100g"}
+        ],
+        "totalCalories": 89
+      }
+    ],
+    "totalCalories": 89,
+    "totalProtein": 1.1,
+    "totalCarbs": 22.8,
+    "totalFats": 0.3,
+    "createdAt": "2026-01-17T10:30:00Z"
+  }
+]

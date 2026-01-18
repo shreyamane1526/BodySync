@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "593524516400",
+    "project_id": "bodysync-71738",
+    "storage_bucket": "bodysync-71738.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:593524516400:android:953769c36f0acb39226ff5",
+        "android_client_info": {
+          "package_name": "com.bodysync.app"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCij9mp-7MozSWzSUykp_qXaI_VquB0y3Q"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

@@ -1,0 +1,19 @@
+[
+  {
+    "uid": "uid_alex",
+    "email": "alex@example.com",
+    "name": "Alex",
+    "dob": "1994-05-21",
+    "gender": "male",
+    "heightCm": 175.0,
+    "weightKg": 82.5,
+    "goal": "lose_weight",
+    "goalWeightKg": 72.0,
+    "timeTargetDays": 120,
+    "activityLevel": "moderate",
+    "levelPoints": 1500,
+    "friends": [],
+    "createdAt": "2026-01-17T10:20:00Z",
+    "updatedAt": "2026-01-17T10:20:00Z"
+  }
+]

@@ -1,0 +1,20 @@
+[
+  {
+    "id": "ex_pushups_001",
+    "name": "Push-ups",
+    "description": "Standard push-ups",
+    "muscleGroups": ["chest","triceps"],
+    "difficulty": "beginner",
+    "durationMinutes": 10,
+    "caloriesApprox": 50
+  },
+  {
+    "id": "ex_squat_001",
+    "name": "Bodyweight Squats",
+    "description": "Squats for quads and glutes",
+    "muscleGroups": ["legs","glutes"],
+    "difficulty": "beginner",
+    "durationMinutes": 8,
+    "caloriesApprox": 40
+  }
+]
